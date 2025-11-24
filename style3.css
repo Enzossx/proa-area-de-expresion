@@ -1,0 +1,116 @@
+html, body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  footer {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    margin-top: 40px;
+    text-align: center;
+  }
+
+
+  footer p {
+    margin: 5px 0;
+  }
+
+
+  footer .creators {
+    font-size: 0.9em;
+    color: #ccc;
+  }
+ 
+  /* Header con imagen de fondo */
+  .header {
+    background-size: cover;
+    background-color: #1976D2;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: px 20px;
+    position: relative;
+  }
+ 
+  .header::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4); /* oscurece un poco para que el texto se lea bien */
+    z-index: 0;
+  }
+ 
+  /* Botones en 2 columnas */
+  main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+  }
+ 
+  .links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+    gap: 25px;
+    justify-items: center;
+    width: 100%;
+    max-width: 600px;
+  }
+ 
+  /* Estilo de los botones */
+  .links a {
+    display: block;
+    text-decoration: none;
+    background-color: #2196F3;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 15px 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+ 
+  .links a:hover {
+    background-color: #1976D2;
+    transform: translateY(-3px);
+  }
+.header-image {
+  display: block;
+  width: 100px; /* ajustá según el tamaño que quieras */
+  height: 100px;
+  margin: 0 auto; /* centra la imagen */
+  background-image: url("logo proa.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer; /* muestra el cursor de enlace */
+  transition: transform 0.3s;
+  position: relative;
+  z-index: 2;
+}
+
+.header-image:hover {
+  transform: scale(1.05);
+}
+  .header-text {
+    padding: 40px 20px;
+  }
+ 
+  .header-text h1 {
+    font-size: 3rem;
+    margin: 0;
+  }
+ 
+  .header-text h2 {
+    font-size: 1.5rem;
+    margin-top: 10px;
+  }
